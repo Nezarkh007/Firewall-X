@@ -1,0 +1,394 @@
+                         FIREWALL-X
+              PROPRIETARY SOURCE-AVAILABLE LICENSE
+                  Version 1.0, December 2026
+
+               Copyright (c) 2026 Nezar Khorri
+                     All Rights Reserved.
+
+     TERMS AND CONDITIONS FOR USE, MODIFICATION AND DISTRIBUTION
+
+
+1. DEFINITIONS
+
+   "Software" means the work of authorship known as "Firewall-X",
+   including its source code, executable files, documentation,
+   graphical interfaces, original security mechanisms,
+   configurations, scripts, updates, and associated materials
+   published at:
+
+   https://github.com/Nezarkh007/Firewall-X
+
+   "Author" means Nezar Khorri, the original creator and
+   copyright holder of the Software.
+
+   "Licensee" means any individual, organization, or entity
+   accessing, downloading, modifying, or using the Software.
+
+   "Non-Commercial Use" means strictly personal, private,
+   educational, or independent research use that does not
+   directly or indirectly generate commercial benefit.
+
+   "Commercial Use" means any use intended to generate revenue,
+   profit, business value, professional advantage, or other
+   commercial benefit, directly or indirectly.
+
+   "Redistribution" means making the Software, its source code,
+   executable files, substantial portions, or derivative works
+   available to third parties, whether publicly or privately,
+   for payment or free of charge.
+
+   "Derivative Work" means any work incorporating, adapting,
+   translating, modifying, or reproducing copyright-protected
+   portions of the Software.
+
+
+2. OWNERSHIP AND INTELLECTUAL PROPERTY
+
+   Firewall-X is proprietary software protected by applicable
+   copyright and intellectual property laws.
+
+   All intellectual property rights owned by the Author in
+   the Software remain the exclusive property of Nezar Khorri.
+
+   Public availability of the source code does not constitute
+   a transfer of ownership, dedication to the public domain,
+   or permission for unrestricted use.
+
+   Firewall-X is source-available, not open-source.
+
+   All rights not expressly granted under this License or
+   applicable law are reserved by the Author.
+
+
+3. LIMITED LICENSE GRANT
+
+   Subject to compliance with this License, the Author grants
+   the Licensee a limited, non-exclusive, non-transferable,
+   non-sublicensable, royalty-free license to:
+
+   (a) Access, view, and inspect the publicly available source
+       code of the Software.
+
+   (b) Download, install, and execute the Software exclusively
+       for personal, educational, and Non-Commercial Use.
+
+   (c) Create copies reasonably necessary for permitted
+       private use.
+
+   (d) Modify the Software exclusively for private,
+       Non-Commercial Use, provided that such modifications
+       are not redistributed.
+
+   (e) Evaluate the Software in private cybersecurity
+       laboratories and authorized testing environments
+       for Non-Commercial Use.
+
+   No ownership or commercial exploitation rights are
+   transferred to the Licensee.
+
+
+4. COMMERCIAL USE PROHIBITION
+
+   Without prior written authorization from the Author,
+   the Licensee shall not:
+
+   (a) Use the Software for commercial, professional,
+       corporate, or governmental purposes.
+
+   (b) Sell, resell, rent, lease, sublicense, or monetize
+       the Software or any Derivative Work.
+
+   (c) Incorporate the Software into commercial cybersecurity
+       products, applications, platforms, or services.
+
+   (d) Offer the Software through paid subscriptions,
+       hosted services, software-as-a-service platforms,
+       managed security services, or consulting services.
+
+   (e) Use the Software as part of paid penetration testing,
+       security auditing, or cybersecurity consulting.
+
+   (f) Use the Software within commercial or governmental
+       infrastructure without written authorization.
+
+   (g) Bundle the Software with any commercially offered
+       product or service.
+
+   (h) Use the Software to generate direct or indirect
+       financial or commercial benefit.
+
+   These restrictions apply regardless of whether the
+   Software has been modified, renamed, rebranded,
+   compiled, or integrated into another system.
+
+
+5. REDISTRIBUTION PROHIBITION
+
+   Both commercial and non-commercial redistribution are
+   strictly prohibited without prior written authorization
+   from the Author, except where expressly permitted by
+   applicable law or binding platform terms.
+
+   The Licensee shall not:
+
+   (a) Independently publish, upload, mirror, or redistribute
+       the Software on another repository, website, platform,
+       or distribution service.
+
+   (b) Distribute modified or unmodified copies of the
+       Software to third parties.
+
+   (c) Publish or distribute Derivative Works containing
+       copyright-protected portions of the Software.
+
+   (d) Distribute compiled executables, packaged versions,
+       installers, containers, or binaries derived from
+       the Software.
+
+   (e) Incorporate copyright-protected portions of the
+       Software into other distributed projects.
+
+   (f) Redistribute the Software under another license.
+
+   (g) Reproduce copyright-protected portions of the Software
+       for unauthorized publication or distribution.
+
+   Sharing a hyperlink to the Author's official repository
+   is permitted.
+
+   Platform-native viewing and forking expressly authorized
+   by applicable platform terms remain subject to those
+   terms. Such functionality does not grant additional
+   commercial or independent redistribution rights.
+
+
+6. SOURCE CODE AND BRAND PROTECTION
+
+   The Licensee shall not, without prior written authorization:
+
+   (a) Extract or reuse copyright-protected source code
+       outside the scope of the permitted private use.
+
+   (b) Incorporate protected components of Firewall-X into
+       another distributed software product.
+
+   (c) Create and distribute unauthorized clones of Firewall-X
+       that reproduce copyright-protected material.
+
+   (d) Rename, rebrand, or disguise the Software for
+       unauthorized distribution or commercial exploitation.
+
+   (e) Use the Firewall-X name, logo, or original graphical
+       assets to market unauthorized copies.
+
+   (f) Misrepresent the origin or ownership of the Software.
+
+   Nothing in this section restricts independently developed
+   implementations that do not infringe the Author's rights,
+   or activities expressly permitted by applicable law.
+
+
+7. ATTRIBUTION AND COPYRIGHT PROTECTION
+
+   The Licensee must preserve all original copyright notices,
+   attribution statements, and license information in all
+   permitted copies of the Software.
+
+   The Licensee shall not:
+
+   (a) Remove, alter, conceal, or falsify copyright notices.
+
+   (b) Claim authorship or ownership of the Author's
+       original work.
+
+   (c) Replace the Author's identity with another identity
+       for the purpose of misrepresenting ownership.
+
+   (d) Use the Author's name, identity, or branding to imply
+       sponsorship, endorsement, or affiliation without
+       prior written authorization.
+
+
+8. COMMERCIAL LICENSING AND SPECIAL PERMISSIONS
+
+   The Author retains the exclusive right to commercially
+   license, sell, distribute, and otherwise exploit the
+   intellectual property rights owned by the Author in
+   Firewall-X.
+
+   Any individual or organization seeking commercial use,
+   redistribution, resale, sublicensing, enterprise
+   deployment, or other additional permissions must obtain
+   a separate written agreement from the Author.
+
+   Commercial licensing inquiries:
+
+       Author:  Nezar Khorri
+       Email:   nezar.khourri@gmail.com
+       GitHub:  https://github.com/Nezarkh007
+       Project: https://github.com/Nezarkh007/Firewall-X
+
+   The Author reserves the right to grant, refuse, negotiate,
+   or impose conditions on additional licensing permissions.
+
+   No additional permission shall be inferred from silence,
+   public availability, or previous communications.
+
+
+9. THIRD-PARTY COMPONENTS
+
+   Third-party libraries, dependencies, frameworks, and other
+   materials included in or used by the Software remain
+   subject to their respective licenses.
+
+   Nothing in this License restricts rights independently
+   granted under applicable third-party licenses.
+
+
+10. RESPONSIBLE AND LAWFUL USE
+
+   Firewall-X is intended for lawful security, educational,
+   research, and authorized defensive cybersecurity purposes.
+
+   The Licensee is solely responsible for ensuring that
+   their use of the Software complies with applicable
+   laws and regulations.
+
+   The Author does not authorize the use of the Software for:
+
+   (a) Unauthorized access to computer systems or networks.
+
+   (b) Illegal interception or monitoring of communications.
+
+   (c) Unauthorized disruption of systems or services.
+
+   (d) Unauthorized collection of confidential information.
+
+   (e) Any other unlawful or malicious activity.
+
+   The Licensee is responsible for obtaining all necessary
+   permissions before deploying or testing the Software
+   on systems belonging to third parties.
+
+
+11. DISCLAIMER OF WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE",
+   WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+   SECURITY, ACCURACY, AVAILABILITY, AND NON-INFRINGEMENT.
+
+   THE AUTHOR DOES NOT GUARANTEE THAT FIREWALL-X WILL
+   DETECT, PREVENT, OR MITIGATE ALL SECURITY THREATS,
+   VULNERABILITIES, NETWORK ATTACKS, OR UNAUTHORIZED ACCESS.
+
+   THE AUTHOR DOES NOT GUARANTEE THAT THE SOFTWARE WILL
+   BE ERROR-FREE, SECURE, UNINTERRUPTED, OR SUITABLE FOR
+   ANY PARTICULAR PURPOSE.
+
+   THE SOFTWARE IS NOT A GUARANTEE OF COMPLETE SECURITY.
+
+
+12. LIMITATION OF LIABILITY
+
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW,
+   THE AUTHOR SHALL NOT BE LIABLE FOR ANY DIRECT,
+   INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL,
+   OR EXEMPLARY DAMAGES ARISING FROM THE USE, MISUSE,
+   DISTRIBUTION, OR INABILITY TO USE THE SOFTWARE.
+
+   THIS INCLUDES, WITHOUT LIMITATION:
+
+   (A) LOSS OF DATA OR CONFIDENTIAL INFORMATION.
+
+   (B) SECURITY BREACHES OR UNAUTHORIZED ACCESS.
+
+   (C) NETWORK DISRUPTION OR SYSTEM FAILURE.
+
+   (D) FINANCIAL LOSS OR BUSINESS INTERRUPTION.
+
+   (E) LOSS OF PROFITS OR REPUTATIONAL DAMAGE.
+
+   THE LICENSEE ASSUMES ALL RISKS ASSOCIATED WITH THE
+   USE AND DEPLOYMENT OF THE SOFTWARE.
+
+
+13. TERMINATION
+
+   Any violation of this License automatically terminates
+   the rights granted to the Licensee under this License.
+
+   Upon termination, the Licensee must:
+
+   (a) Immediately cease all use of the Software under
+       this License.
+
+   (b) Delete or destroy all copies and Derivative Works
+       held under this License, except where retention
+       is required by applicable law.
+
+   (c) Cease any unauthorized publication, redistribution,
+       resale, or commercial exploitation.
+
+   Termination does not prevent the Author from pursuing
+   remedies available under applicable law.
+
+   Provisions concerning ownership, copyright protection,
+   warranty disclaimers, liability, and enforcement shall
+   survive termination.
+
+
+14. ENFORCEMENT AND LEGAL REMEDIES
+
+   The Author reserves the right to pursue available legal
+   remedies for unauthorized use, reproduction, modification,
+   redistribution, resale, or commercial exploitation of
+   the Software.
+
+   Such remedies may include, where legally applicable:
+
+   (a) Copyright infringement claims.
+
+   (b) Copyright takedown requests.
+
+   (c) Injunctive relief.
+
+   (d) Financial compensation and damages.
+
+   (e) Other remedies available under applicable law.
+
+
+15. FUTURE VERSIONS
+
+   The Author reserves the right to modify the licensing
+   terms applicable to future releases of Firewall-X.
+
+   Publication of a new license version does not
+   retroactively alter rights validly granted under
+   previous versions.
+
+
+16. SEVERABILITY
+
+   If any provision of this License is determined to be
+   invalid or unenforceable, the remaining provisions
+   shall remain effective to the extent permitted by
+   applicable law.
+
+
+17. RESERVATION OF RIGHTS
+
+   All rights not expressly granted under this License
+   are reserved by Nezar Khorri.
+
+   Public access to Firewall-X does not constitute
+   permission to commercially exploit, sell, resell,
+   redistribute, or claim ownership of the Software.
+
+
+                 END OF TERMS AND CONDITIONS
+
+                         FIREWALL-X
+               Copyright (c) 2026 Nezar Khorri
+                     All Rights Reserved.
