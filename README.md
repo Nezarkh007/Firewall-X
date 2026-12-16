@@ -26,3 +26,9 @@ A Python-based firewall designed to enhance your network security by filtering t
    ```bash  
    git clone https://github.com/Nezarkh007/Firewall-X
    cd firewall-x  
+
+[![License: Proprietary](https://img.shields.io/badge/License-Proprietary-gold.svg)](./LICENSE)
+[![Source Available](https://img.shields.io/badge/Source-Available-blue.svg)](./LICENSE)
+[![Commercial Use](https://img.shields.io/badge/Commercial_Use-Restricted-red.svg)](./LICENSE)
+[![Redistribution](https://img.shields.io/badge/Redistribution-Prohibited-red.svg)](./LICENSE)
+[![Author](https://img.shields.io/badge/Author-Nezar_Khorri-black.svg)](https://github.com/Nezarkh007)
